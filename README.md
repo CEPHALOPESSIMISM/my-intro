@@ -55,3 +55,5 @@ did you know, with boost mobile you c
 <img width="99" height="56" alt="dfboxco-3e0276bd-7589-4894-9dca-8353e66d037d" src="https://github.com/user-attachments/assets/fb12f5d9-aa10-4491-8060-1fa187fd6689" />
 
 uhhh obligatory DNI: ALFRED'S PLAYHOUSE, HOUSE OF PUSO, BOYFRIEND TO DEATH, MY DEAR HATCHETMAN, HAZBIN HOTEL, HELLUVA BOSS, MY HERO ACADEMIA, DEADPLATE, KILLING STALKING, YARACHIN BITCH CLUB, FORSAKEN, DIE OF DEATH, PRESSURE, 2DOC/MURDOC SHIPS, MURDOC FANS IN GENERAL KIN DOUBLES, YUME DOUBLES, UHH BASIC DNI..
+
+@/candytusk and associated people also dni that guy is fucking disgusting. he lied about/hid his age, posted pornography where minors could see, engaged in sexual jokes when someone was venting, and lied about it when called out. narwhal you were my best fucking friend until september 2025, and i'm glad i cut you off especially after hearing what you did behind closed doors these past few days. good riddance to you.
